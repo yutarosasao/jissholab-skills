@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jissholab": {
+      "type": "http",
+      "url": "https://jissholab.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${JISSHOLAB_MCP_TOKEN:-}"
+      }
+    }
+  }
+}

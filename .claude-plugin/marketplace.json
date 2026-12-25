@@ -1,0 +1,12 @@
+{
+  "name": "jissholab",
+  "description": "実証ラボ (Jissho Lab) の開発者向けの Skills と MCP の接続",
+  "owner": { "name": "実証ラボ (Jissho Lab)" },
+  "plugins": [
+    {
+      "name": "jissholab",
+      "source": "./",
+      "description": "掲載の下書き、参加コードの組み込みと確認、公開前のセキュリティの点検"
+    }
+  ]
+}

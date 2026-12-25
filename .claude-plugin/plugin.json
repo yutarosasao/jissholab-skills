@@ -1,0 +1,13 @@
+{
+  "name": "jissholab",
+  "displayName": "実証ラボ (Jissho Lab)",
+  "version": "1.0.0",
+  "description": "実証ラボへの掲載の下書き、参加コードの組み込みと確認、公開前のセキュリティの点検",
+  "author": { "name": "実証ラボ (Jissho Lab)", "url": "https://jissholab.com" },
+  "homepage": "https://jissholab.com",
+  "privacyPolicyUrl": "https://jissholab.com/privacy",
+  "termsOfServiceUrl": "https://jissholab.com/terms",
+  "repository": "https://github.com/yutarosasao/jissholab-skills",
+  "license": "MIT",
+  "keywords": ["jissholab", "listing", "coupon", "security"]
+}
